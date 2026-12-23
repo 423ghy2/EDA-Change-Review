@@ -1,0 +1,12 @@
+{
+  "name": "demo",
+  "format": "folder",
+  "profile": {
+    "pcbs": {
+      "1111111111111111": {
+        "title": "Demo",
+        "uuid": "1111111111111111"
+      }
+    }
+  }
+}

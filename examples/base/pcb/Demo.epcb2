@@ -1,0 +1,15 @@
+{"type":"DOCHEAD"}||{"docType":"DEVICE","uuid":"d"}|
+{"type":"META","id":"META"}||{"attributes":{"Manufacturer":"Demo"}}|
+{"type":"DOCHEAD"}||{"docType":"PCB","uuid":"1111111111111111"}|
+{"type":"COMPONENT","id":"R1"}||{"attrs":{}}|
+{"type":"ATTR","id":"R1Designator"}||{"parentId":"R1","key":"Designator","value":"R1"}|
+{"type":"ATTR","id":"R1Device"}||{"parentId":"R1","key":"Device","value":"d"}|
+{"type":"ATTR","id":"R1Value"}||{"parentId":"R1","key":"Value","value":"10k"}|
+{"type":"ATTR","id":"R1Note"}||{"parentId":"R1","key":"Note","value":"ok"}|
+{"type":"PAD_NET","id":"[\"PAD_NET\",\"R1\",\"1\",\"e1\"]"}||{"padNet":"IN"}|
+{"type":"COMPONENT","id":"R2"}||{"attrs":{}}|
+{"type":"ATTR","id":"R2Designator"}||{"parentId":"R2","key":"Designator","value":"R2"}|
+{"type":"ATTR","id":"R2Device"}||{"parentId":"R2","key":"Device","value":"d"}|
+{"type":"ATTR","id":"R2Value"}||{"parentId":"R2","key":"Value","value":"10k"}|
+{"type":"ATTR","id":"R2Note"}||{"parentId":"R2","key":"Note","value":"ok"}|
+{"type":"PAD_NET","id":"[\"PAD_NET\",\"R2\",\"1\",\"e1\"]"}||{"padNet":"IN"}|

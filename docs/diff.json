@@ -1,0 +1,340 @@
+{
+  "schema": 1,
+  "status": "发现变更",
+  "changes": [
+    {
+      "key": "PCB/1111111111111111/R1",
+      "kind": "属性",
+      "field": "Note",
+      "before": {
+        "value": "ok",
+        "ev": {
+          "loc": "pcb/Demo.epcb2#L8",
+          "raw": "{\"type\":\"ATTR\",\"id\":\"R1Note\"}||{\"parentId\":\"R1\",\"key\":\"Note\",\"value\":\"ok\"}|"
+        }
+      },
+      "after": {
+        "value": "verify",
+        "ev": {
+          "loc": "pcb/Demo.epcb2#L8",
+          "raw": "{\"type\":\"ATTR\",\"id\":\"R1Note\"}||{\"parentId\":\"R1\",\"key\":\"Note\",\"value\":\"verify\"}|"
+        }
+      }
+    },
+    {
+      "key": "PCB/1111111111111111/R1",
+      "kind": "物料",
+      "field": "Value",
+      "before": {
+        "value": "10k",
+        "ev": {
+          "loc": "pcb/Demo.epcb2#L7",
+          "raw": "{\"type\":\"ATTR\",\"id\":\"R1Value\"}||{\"parentId\":\"R1\",\"key\":\"Value\",\"value\":\"10k\"}|"
+        }
+      },
+      "after": {
+        "value": "22k",
+        "ev": {
+          "loc": "pcb/Demo.epcb2#L7",
+          "raw": "{\"type\":\"ATTR\",\"id\":\"R1Value\"}||{\"parentId\":\"R1\",\"key\":\"Value\",\"value\":\"22k\"}|"
+        }
+      }
+    },
+    {
+      "key": "PCB/1111111111111111/R1",
+      "kind": "网络",
+      "field": "1",
+      "before": {
+        "value": "IN",
+        "ev": {
+          "loc": "pcb/Demo.epcb2#L9",
+          "raw": "{\"type\":\"PAD_NET\",\"id\":\"[\\\"PAD_NET\\\",\\\"R1\\\",\\\"1\\\",\\\"e1\\\"]\"}||{\"padNet\":\"IN\"}|"
+        }
+      },
+      "after": {
+        "value": "OUT",
+        "ev": {
+          "loc": "pcb/Demo.epcb2#L9",
+          "raw": "{\"type\":\"PAD_NET\",\"id\":\"[\\\"PAD_NET\\\",\\\"R1\\\",\\\"1\\\",\\\"e1\\\"]\"}||{\"padNet\":\"OUT\"}|"
+        }
+      }
+    },
+    {
+      "key": "PCB/1111111111111111/R2",
+      "kind": "删除",
+      "field": "位号",
+      "before": {
+        "value": "R2",
+        "ev": {
+          "loc": "pcb/Demo.epcb2#L11",
+          "raw": "{\"type\":\"ATTR\",\"id\":\"R2Designator\"}||{\"parentId\":\"R2\",\"key\":\"Designator\",\"value\":\"R2\"}|"
+        }
+      },
+      "after": null
+    },
+    {
+      "key": "PCB/1111111111111111/R3",
+      "kind": "新增",
+      "field": "位号",
+      "before": null,
+      "after": {
+        "value": "R3",
+        "ev": {
+          "loc": "pcb/Demo.epcb2#L11",
+          "raw": "{\"type\":\"ATTR\",\"id\":\"R3Designator\"}||{\"parentId\":\"R3\",\"key\":\"Designator\",\"value\":\"R3\"}|"
+        }
+      }
+    }
+  ],
+  "unknown": [],
+  "baseline": {
+    "index": "demo.eprj3",
+    "files": {
+      "demo.eprj3": "81702684bdb34898030ea2f7b63e6d8f26707bfe240bf69528f7e68cee805bf4",
+      "pcb/Demo.epcb2": "85702c2d5391a54fd6761d290418baace5b50ac2e09838dc566baa2bb4972a03"
+    },
+    "docs": [
+      [
+        "PCB",
+        "1111111111111111",
+        "pcb/Demo.epcb2"
+      ]
+    ],
+    "parts": {
+      "PCB/1111111111111111/R1": {
+        "id": "R1",
+        "ref": "R1",
+        "ev": {
+          "loc": "pcb/Demo.epcb2#L4",
+          "raw": "{\"type\":\"COMPONENT\",\"id\":\"R1\"}||{\"attrs\":{}}|"
+        },
+        "fields": {
+          "Designator": {
+            "value": "R1",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L5",
+              "raw": "{\"type\":\"ATTR\",\"id\":\"R1Designator\"}||{\"parentId\":\"R1\",\"key\":\"Designator\",\"value\":\"R1\"}|"
+            }
+          },
+          "Device": {
+            "value": "d",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L6",
+              "raw": "{\"type\":\"ATTR\",\"id\":\"R1Device\"}||{\"parentId\":\"R1\",\"key\":\"Device\",\"value\":\"d\"}|"
+            }
+          },
+          "Value": {
+            "value": "10k",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L7",
+              "raw": "{\"type\":\"ATTR\",\"id\":\"R1Value\"}||{\"parentId\":\"R1\",\"key\":\"Value\",\"value\":\"10k\"}|"
+            }
+          },
+          "Note": {
+            "value": "ok",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L8",
+              "raw": "{\"type\":\"ATTR\",\"id\":\"R1Note\"}||{\"parentId\":\"R1\",\"key\":\"Note\",\"value\":\"ok\"}|"
+            }
+          },
+          "库.Manufacturer": {
+            "value": "Demo",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L2",
+              "raw": "{\"type\":\"META\",\"id\":\"META\"}||{\"attributes\":{\"Manufacturer\":\"Demo\"}}|"
+            }
+          }
+        },
+        "nets": {
+          "1": {
+            "value": "IN",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L9",
+              "raw": "{\"type\":\"PAD_NET\",\"id\":\"[\\\"PAD_NET\\\",\\\"R1\\\",\\\"1\\\",\\\"e1\\\"]\"}||{\"padNet\":\"IN\"}|"
+            }
+          }
+        }
+      },
+      "PCB/1111111111111111/R2": {
+        "id": "R2",
+        "ref": "R2",
+        "ev": {
+          "loc": "pcb/Demo.epcb2#L10",
+          "raw": "{\"type\":\"COMPONENT\",\"id\":\"R2\"}||{\"attrs\":{}}|"
+        },
+        "fields": {
+          "Designator": {
+            "value": "R2",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L11",
+              "raw": "{\"type\":\"ATTR\",\"id\":\"R2Designator\"}||{\"parentId\":\"R2\",\"key\":\"Designator\",\"value\":\"R2\"}|"
+            }
+          },
+          "Device": {
+            "value": "d",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L12",
+              "raw": "{\"type\":\"ATTR\",\"id\":\"R2Device\"}||{\"parentId\":\"R2\",\"key\":\"Device\",\"value\":\"d\"}|"
+            }
+          },
+          "Value": {
+            "value": "10k",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L13",
+              "raw": "{\"type\":\"ATTR\",\"id\":\"R2Value\"}||{\"parentId\":\"R2\",\"key\":\"Value\",\"value\":\"10k\"}|"
+            }
+          },
+          "Note": {
+            "value": "ok",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L14",
+              "raw": "{\"type\":\"ATTR\",\"id\":\"R2Note\"}||{\"parentId\":\"R2\",\"key\":\"Note\",\"value\":\"ok\"}|"
+            }
+          },
+          "库.Manufacturer": {
+            "value": "Demo",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L2",
+              "raw": "{\"type\":\"META\",\"id\":\"META\"}||{\"attributes\":{\"Manufacturer\":\"Demo\"}}|"
+            }
+          }
+        },
+        "nets": {
+          "1": {
+            "value": "IN",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L15",
+              "raw": "{\"type\":\"PAD_NET\",\"id\":\"[\\\"PAD_NET\\\",\\\"R2\\\",\\\"1\\\",\\\"e1\\\"]\"}||{\"padNet\":\"IN\"}|"
+            }
+          }
+        }
+      }
+    },
+    "gaps": []
+  },
+  "revision": {
+    "index": "demo.eprj3",
+    "files": {
+      "demo.eprj3": "81702684bdb34898030ea2f7b63e6d8f26707bfe240bf69528f7e68cee805bf4",
+      "pcb/Demo.epcb2": "62bef72baf25e82457d08aff49534db4dbf2f2d62b87fc58ec962144c71f7c82"
+    },
+    "docs": [
+      [
+        "PCB",
+        "1111111111111111",
+        "pcb/Demo.epcb2"
+      ]
+    ],
+    "parts": {
+      "PCB/1111111111111111/R1": {
+        "id": "R1",
+        "ref": "R1",
+        "ev": {
+          "loc": "pcb/Demo.epcb2#L4",
+          "raw": "{\"type\":\"COMPONENT\",\"id\":\"R1\"}||{\"attrs\":{}}|"
+        },
+        "fields": {
+          "Designator": {
+            "value": "R1",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L5",
+              "raw": "{\"type\":\"ATTR\",\"id\":\"R1Designator\"}||{\"parentId\":\"R1\",\"key\":\"Designator\",\"value\":\"R1\"}|"
+            }
+          },
+          "Device": {
+            "value": "d",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L6",
+              "raw": "{\"type\":\"ATTR\",\"id\":\"R1Device\"}||{\"parentId\":\"R1\",\"key\":\"Device\",\"value\":\"d\"}|"
+            }
+          },
+          "Value": {
+            "value": "22k",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L7",
+              "raw": "{\"type\":\"ATTR\",\"id\":\"R1Value\"}||{\"parentId\":\"R1\",\"key\":\"Value\",\"value\":\"22k\"}|"
+            }
+          },
+          "Note": {
+            "value": "verify",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L8",
+              "raw": "{\"type\":\"ATTR\",\"id\":\"R1Note\"}||{\"parentId\":\"R1\",\"key\":\"Note\",\"value\":\"verify\"}|"
+            }
+          },
+          "库.Manufacturer": {
+            "value": "Demo",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L2",
+              "raw": "{\"type\":\"META\",\"id\":\"META\"}||{\"attributes\":{\"Manufacturer\":\"Demo\"}}|"
+            }
+          }
+        },
+        "nets": {
+          "1": {
+            "value": "OUT",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L9",
+              "raw": "{\"type\":\"PAD_NET\",\"id\":\"[\\\"PAD_NET\\\",\\\"R1\\\",\\\"1\\\",\\\"e1\\\"]\"}||{\"padNet\":\"OUT\"}|"
+            }
+          }
+        }
+      },
+      "PCB/1111111111111111/R3": {
+        "id": "R3",
+        "ref": "R3",
+        "ev": {
+          "loc": "pcb/Demo.epcb2#L10",
+          "raw": "{\"type\":\"COMPONENT\",\"id\":\"R3\"}||{\"attrs\":{}}|"
+        },
+        "fields": {
+          "Designator": {
+            "value": "R3",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L11",
+              "raw": "{\"type\":\"ATTR\",\"id\":\"R3Designator\"}||{\"parentId\":\"R3\",\"key\":\"Designator\",\"value\":\"R3\"}|"
+            }
+          },
+          "Device": {
+            "value": "d",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L12",
+              "raw": "{\"type\":\"ATTR\",\"id\":\"R3Device\"}||{\"parentId\":\"R3\",\"key\":\"Device\",\"value\":\"d\"}|"
+            }
+          },
+          "Value": {
+            "value": "10k",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L13",
+              "raw": "{\"type\":\"ATTR\",\"id\":\"R3Value\"}||{\"parentId\":\"R3\",\"key\":\"Value\",\"value\":\"10k\"}|"
+            }
+          },
+          "Note": {
+            "value": "ok",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L14",
+              "raw": "{\"type\":\"ATTR\",\"id\":\"R3Note\"}||{\"parentId\":\"R3\",\"key\":\"Note\",\"value\":\"ok\"}|"
+            }
+          },
+          "库.Manufacturer": {
+            "value": "Demo",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L2",
+              "raw": "{\"type\":\"META\",\"id\":\"META\"}||{\"attributes\":{\"Manufacturer\":\"Demo\"}}|"
+            }
+          }
+        },
+        "nets": {
+          "1": {
+            "value": "IN",
+            "ev": {
+              "loc": "pcb/Demo.epcb2#L15",
+              "raw": "{\"type\":\"PAD_NET\",\"id\":\"[\\\"PAD_NET\\\",\\\"R3\\\",\\\"1\\\",\\\"e1\\\"]\"}||{\"padNet\":\"IN\"}|"
+            }
+          }
+        }
+      }
+    },
+    "gaps": []
+  }
+}
